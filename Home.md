@@ -5,7 +5,7 @@ Most of us can relate to kicking back on the couch and enjoying a movie with fri
 Stage 1:  
 Main Discovery Screen, A Details View, and Settings
 User Experience
-In this stage I’ll build the core experience of your movies app.
+In this stage I’ll build the core experience of movies app.
 
 Upon launch, present the user with an grid arrangement of movie posters.
 Allow your user to change sort order via a setting:
