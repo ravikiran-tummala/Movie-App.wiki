@@ -5,7 +5,7 @@ Most of us can relate to kicking back on the couch and enjoying a movie with fri
 # Stage 1:  
 ## Main Discovery Screen, A Details View, and Settings
 ### User Experience
-In this stage I’ll build the core experience of movies app.
+I’ll build the core experience of movies app.
 
 Upon launch, present the user with an grid arrangement of movie posters.
 Allow your user to change sort order via a setting:
@@ -20,7 +20,9 @@ release date
 ***
 
 # Stage 2:
-I’ll add more information to your movie details view:
+## Play trailers, Read Reviews, Favourites
+### User Experience
+I’ll add more information to movie details view:
 I’ll allow users to view and play trailers ( either in the youtube app or a web browser).
 I'll allow users to read reviews of a selected movie.
 I’ll also allow users to mark a movie as a favourite in the details view by tapping a button(star). This is for a local movies collection that you will maintain and does not require an API request*.
