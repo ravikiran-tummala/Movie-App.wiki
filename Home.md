@@ -2,9 +2,9 @@ Welcome to the Movie-App wiki!
 
 Most of us can relate to kicking back on the couch and enjoying a movie with friends and family. In this project, I will build an app to allow users to discover the most popular movies playing.
 
-Stage 1:  
-Main Discovery Screen, A Details View, and Settings
-User Experience
+# Stage 1:  
+## Main Discovery Screen, A Details View, and Settings
+### User Experience
 In this stage I’ll build the core experience of movies app.
 
 Upon launch, present the user with an grid arrangement of movie posters.
@@ -17,7 +17,9 @@ A plot synopsis (called overview in the api)
 user rating (called vote_average in the api)
 release date
 
-Stage 2:
+***
+
+# Stage 2:
 I’ll add more information to your movie details view:
 I’ll allow users to view and play trailers ( either in the youtube app or a web browser).
 I'll allow users to read reviews of a selected movie.
