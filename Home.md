@@ -7,10 +7,10 @@ Most of us can relate to kicking back on the couch and enjoying a movie with fri
 ### User Experience
 I’ll build the core experience of movies app.
 
-Upon launch, present the user with an grid arrangement of movie posters.
-Allow your user to change sort order via a setting:
-The sort order can be by most popular, or by top rated
-Allow the user to tap on a movie poster and transition to a details screen with additional information such as:
+* Upon launch, present the user with an grid arrangement of movie posters.
+* Allow your user to change sort order via a setting:
+* The sort order can be by most popular, or by top rated
+* Allow the user to tap on a movie poster and transition to a details screen with additional information such as:
 original title
 movie poster image thumbnail
 A plot synopsis (called overview in the api)
