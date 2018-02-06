@@ -18,14 +18,14 @@ user rating (called vote_average in the api)
 release date
 
 ***
-# Stage 3:
+# Stage 2:
 ## Offline Support
 * Add Context Providers for Android
 * Add Core Data for iOS
 
 ***
 
-# Stage 2:
+# Stage 3:
 ## Play trailers, Read Reviews, Favourites
 ### User Experience
 * I’ll add more information to movie details view:
