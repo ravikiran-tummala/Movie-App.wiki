@@ -19,6 +19,8 @@ release date
 
 ***
 # Stage 2:
+## Error Handling
+* Handle errors gracefully
 ## Offline Support
 * Add Context Providers for Android
 * Add Core Data for iOS
