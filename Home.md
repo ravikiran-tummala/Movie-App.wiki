@@ -24,6 +24,9 @@ release date
 ## Offline Support
 * Add Context Providers for Android
 * Add Core Data for iOS
+## Support Multiple Screens
+* Add support for iPad
+* Add support for Android Tablets
 
 ***
 
